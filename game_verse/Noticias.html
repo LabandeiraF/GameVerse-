@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - GameVerse</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Particles Background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">GameVerse</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="index.html#juegos">Juegos</a></li>
+                <li><a href="noticias.html" class="active">Noticias</a></li>
+                <li><a href="#comunidad">Comunidad</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- News Hero Section -->
+    <section class="news-hero">
+        <div class="hero-content">
+            <h1>Últimas Noticias Gaming</h1>
+            <p>Mantente al día con las noticias más importantes del mundo de los videojuegos</p>
+        </div>
+    </section>
+
+    <!-- News Filter Section -->
+    <section class="news-filters">
+        <div class="filter-container">
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-category="all">Todas</button>
+                <button class="filter-btn" data-category="lanzamientos">Lanzamientos</button>
+                <button class="filter-btn" data-category="actualizaciones">Actualizaciones</button>
+                <button class="filter-btn" data-category="esports">Esports</button>
+                <button class="filter-btn" data-category="hardware">Hardware</button>
+                <button class="filter-btn" data-category="industria">Industria</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Grid Section -->
+    <section class="news-section">
+        <div class="news-container">
+            <div class="loading-spinner" id="loadingSpinner">
+                <div class="spinner"></div>
+                <p>Cargando noticias...</p>
+            </div>
+            
+            <div class="news-grid" id="newsGrid">
+                <!-- Las noticias se cargarán dinámicamente aquí -->
+            </div>
+            
+            <div class="load-more-container">
+                <button class="load-more-btn" id="loadMoreBtn">Cargar más noticias</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Modal -->
+    <div class="news-modal" id="newsModal">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <div class="modal-header">
+                <img class="modal-image" id="modalImage" src="" alt="">
+                <div class="modal-info">
+                    <h2 class="modal-title" id="modalTitle"></h2>
+                    <div class="modal-meta">
+                        <span class="modal-date" id="modalDate"></span>
+                        <span class="modal-category" id="modalCategory"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-body">
+                <p class="modal-content-text" id="modalContent"></p>
+                <div class="modal-tags" id="modalTags"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="social-links">
+                <a href="#" class="social-link">📘</a>
+                <a href="#" class="social-link">🦅</a>
+                <a href="#" class="social-link">📷</a>
+                <a href="#" class="social-link">🎵</a>
+                <a href="#" class="social-link">📺</a>
+            </div>
+            <p>&copy; 2025 GameVerse. Todos los derechos reservados. Hecho con ❤️ para gamers.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
